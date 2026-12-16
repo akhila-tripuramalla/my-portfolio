@@ -1,150 +1,237 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Akhila Tripuramalla – Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F3F2FA;--surface:#FFFFFF;--ink:#1A1633;--muted:#5C5878;--line:#DCD9EE;--accent:#5B3FE0;--accent-ink:#FFFFFF;--code-bg:#1A1633;--code-ink:#E9E6FF;--code-key:#9FB4FF;--code-str:#8FE3B5;
-  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Public Sans","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12101F;--surface:#1C1930;--ink:#EEEBFF;--muted:#A9A5C7;--line:#2E2A4A;--accent:#9A86FF;--accent-ink:#12101F;--code-bg:#0A0914}}
-:root[data-theme="dark"]{--bg:#12101F;--surface:#1C1930;--ink:#EEEBFF;--muted:#A9A5C7;--line:#2E2A4A;--accent:#9A86FF;--accent-ink:#12101F;--code-bg:#0A0914}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
-header.nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
-.nav b{font:800 1.1rem var(--display)}
-.nav nav{display:flex;gap:1.25rem;flex-wrap:wrap}
-.nav nav a{text-decoration:none;color:var(--muted);font-weight:500}
-.nav nav a:hover{color:var(--accent)}
-.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center;padding:3rem 0 4.5rem}
-h1{font:800 clamp(2.8rem,8vw,5.6rem)/.95 var(--display);letter-spacing:-.03em;margin:0 0 1.25rem}
-.lede{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:0 0 1.75rem}
-.btns{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--accent)}
-.btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.ghost{color:var(--accent)}
-.code{background:var(--code-bg);color:var(--code-ink);border-radius:14px;padding:1.4rem 1.5rem;font:400 .88rem/1.8 var(--mono);overflow-x:auto;box-shadow:10px 10px 0 var(--accent)}
-.code .k{color:var(--code-key)}.code .s{color:var(--code-str)}
-section{padding:3rem 0;border-top:1px solid var(--line)}
-h2{font:700 clamp(1.7rem,4vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 1.75rem}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.5rem}
-.card h3{font:700 1.25rem var(--display);margin:0 0 .25rem}
-.when{font:400 .85rem var(--mono);color:var(--muted);margin:0 0 .75rem}
-.card p{margin:.4rem 0}
-.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
-.tag{font:500 .8rem var(--mono);padding:.2rem .6rem;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
-.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:3px solid var(--accent)}
-.timeline li{position:relative;padding:0 0 1.75rem 1rem}
-.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 9px);top:.5rem;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.timeline h3{font:700 1.2rem var(--display);margin:0}
-.timeline p{margin:.15rem 0 0;color:var(--muted)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
-.skills h3{font:700 1rem var(--display);margin:0 0 .6rem}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
-.edu{list-style:none;margin:0;padding:0}
-.edu li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
-.edu span{color:var(--muted);font-size:.92rem}
-.contact{text-align:left}
-.contact p{max-width:32rem;color:var(--muted);margin:0 0 1.5rem}
-footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.code{box-shadow:6px 6px 0 var(--accent)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tripuramalla Uma Venkata Akhila | Portfolio</title>
+  <style>
+    :root {
+      --primary: #5b21b6;
+      --primary-light: #7c3aed;
+      --accent: #ede9fe;
+      --text-dark: #1f2937;
+      --text-muted: #4b5563;
+      --bg: #f9fafb;
+      --card-bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #ffffff;
+      padding: 4rem 1.5rem 3.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.92;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .header-links a {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.6rem 1.3rem;
+      border-radius: 999px;
+      margin: 0.3rem;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .header-links a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.4rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      margin-bottom: 1.25rem;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: var(--text-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .card .meta {
+      font-size: 0.9rem;
+      color: var(--primary-light);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .skill-tag {
+      background: var(--accent);
+      color: var(--primary);
+      padding: 0.45rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #111827;
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #c4b5fd;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-<header class="nav"><b>Akhila T.</b>
-<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Internships</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
 
-<main>
-<div class="hero">
-  <div>
+  <header>
     <h1>Tripuramalla Uma Venkata Akhila</h1>
-    <p class="lede">I’m a Computer Science student building web and mobile projects in Python, JavaScript and Flutter. I’m looking for a software engineering role where I can ship useful things and keep learning.</p>
-    <div class="btns"><a class="btn primary" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Get in touch</a></div>
-  </div>
-  <div class="code" role="img" aria-label="Summary of Akhila’s profile as a code snippet"><span class="k">akhila</span> = {<br>
-&nbsp;&nbsp;<span class="k">"degree"</span>: <span class="s">"B.Tech CSE, 2027"</span>,<br>
-&nbsp;&nbsp;<span class="k">"college"</span>: <span class="s">"Tirumala Engineering College"</span>,<br>
-&nbsp;&nbsp;<span class="k">"cgpa"</span>: 8.0,<br>
-&nbsp;&nbsp;<span class="k">"languages"</span>: [<span class="s">"C"</span>, <span class="s">"Python"</span>, <span class="s">"Java"</span>, <span class="s">"SQL"</span>],<br>
-&nbsp;&nbsp;<span class="k">"internships"</span>: 3,<br>
-&nbsp;&nbsp;<span class="k">"base"</span>: <span class="s">"Andhra Pradesh, India"</span><br>}</div>
-</div>
+    <p>Computer Science Student &amp; Developer passionate about building practical mobile apps, web solutions, and solving real-world problems.</p>
+    <div class="header-links">
+      <a href="#projects">View Projects</a>
+      <a href="#internships">Internships</a>
+      <a href="https://github.com/akhila-tripuramalla" target="_blank" rel="noopener">GitHub Profile</a>
+    </div>
+  </header>
 
-<section id="about">
-  <h2>About me</h2>
-  <p style="max-width:40rem;margin:0">I have a strong foundation in Python, HTML and object-oriented programming, and I enjoy solving problems with clean, efficient code. I want to contribute to a dynamic team by building reliable software while growing my technical and professional skills. Outside code, I like watching movies and listening to music.</p>
-</section>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I am an aspiring software and mobile application developer with hands-on experience in Flutter/Dart, Python, Java, and web technologies. I enjoy turning everyday real-world challenges into clean, user-friendly software applications.
+        </p>
+      </div>
+    </section>
 
-<section id="projects">
-  <h2>Projects</h2>
-  <div class="grid3">
-    <article class="card"><h3>StyleMatch</h3><p class="when">Jan – Feb 2026</p><p>A smart shopping website for browsing products across categories, helping users find options within their budget.</p><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div></article>
-    <article class="card"><h3>VoltNest</h3><p class="when">Aug – Sep 2025</p><p>A proposed mobile app for electrical, plumbing, wiring and inverter services that helps customers find local service providers.</p><div class="tags"><span class="tag">Flutter</span></div></article>
-    <article class="card"><h3>NearBuy</h3><p class="when">Mar – Apr 2025</p><p>A local vendor discovery platform that helps users find nearby shops and explore local products.</p></article>
-  </div>
-</section>
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="card">
+        <h3>VoltNest — Home Maintenance &amp; Electrical Estimation App</h3>
+        <div class="meta">Flutter &bull; Dart &bull; Android Studio</div>
+        <p>
+          A custom mobile application built to streamline material calculation and repair pricing across four service domains: house wiring, plumbing, inverter fixing, and electrical repairs—helping technicians generate fast, accurate material estimates for pipes, sockets, switchboards, fans, and lights.
+        </p>
+      </div>
 
-<section id="experience">
-  <h2>Internships</h2>
-  <ol class="timeline">
-    <li><h3>BlackBucks</h3><p>June – August 2026</p></li>
-    <li><h3>Codec Technologies</h3><p>June – July 2026 · Artificial Intelligence</p></li>
-    <li><h3>Thiranex</h3><p>May – June 2026</p></li>
-  </ol>
-  <p style="color:var(--muted);margin:0">Completed internships in Artificial Intelligence and Web Development.</p>
-</section>
+      <div class="card">
+        <h3>Personal Developer Portfolio</h3>
+        <div class="meta">HTML5 &bull; CSS3 &bull; GitHub Pages</div>
+        <p>
+          A responsive personal portfolio website designed and deployed on GitHub Pages to showcase academic milestones, technical skills, internship experience, and software projects.
+        </p>
+      </div>
+    </section>
 
-<section id="skills">
-  <h2>Skills</h2>
-  <div class="skills">
-    <div><h3>Programming</h3><div class="tags"><span class="tag">C</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">SQL</span></div></div>
-    <div><h3>Web</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div></div>
-    <div><h3>Concepts</h3><div class="tags"><span class="tag">OOP</span><span class="tag">Python automation</span></div></div>
-    <div><h3>Soft skills</h3><div class="tags"><span class="tag">Communication</span><span class="tag">Teamwork</span><span class="tag">Adaptability</span></div></div>
-  </div>
-</section>
+    <section id="internships">
+      <h2>Internships</h2>
+      <div class="card">
+        <h3>AI &amp; Software Development Intern</h3>
+        <div class="meta">Codec Technologies</div>
+        <p>
+          Completed a focused internship working on artificial intelligence concepts, Python programming workflows, and practical problem-solving assignments.
+        </p>
+      </div>
 
-<section id="background">
-  <div class="two">
-    <div>
+      <div class="card">
+        <h3>Technical Intern</h3>
+        <div class="meta">Thiranex</div>
+        <p>
+          Gained hands-on exposure to software development practices, project documentation, and collaborative engineering tasks.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">Python 3</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">Dart &amp; Flutter</span>
+        <span class="skill-tag">HTML5 &amp; CSS3</span>
+        <span class="skill-tag">Android Studio</span>
+        <span class="skill-tag">Git &amp; GitHub</span>
+        <span class="skill-tag">Problem Solving</span>
+      </div>
+    </section>
+
+    <section id="education">
       <h2>Education</h2>
-      <ul class="edu">
-        <li><div>B.Tech, Computer Science and Engineering<br><span>Tirumala Engineering College</span></div><span>2023–2027</span></li>
-        <li><div>Intermediate (MPC)<br><span>Sri Vikas Junior College, Dachepalli</span></div><span>2021–2023</span></li>
-        <li><div>SSC<br><span>Durga Public School, Dachepalli</span></div><span>2020–2021</span></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Certifications</h2>
-      <ul class="edu">
-        <li><div>AWS Cloud Practitioner Essentials</div></li>
-        <li><div>Deloitte Cyber Job Simulation</div></li>
-        <li><div>Infosys, NASSCOM, NPTEL, HP LIFE</div></li>
-      </ul>
-      <p style="color:var(--muted);margin:1rem 0 0">Languages: English, Telugu, Hindi</p>
-    </div>
-  </div>
-</section>
+      <div class="card">
+        <h3>B.Tech in Computer Science &amp; Engineering</h3>
+        <div class="meta">Reg. No: 23NE1A05O3</div>
+        <p>Focused on Data Structures, Algorithms, Object-Oriented Programming, and Mobile/Web Application Development.</p>
+      </div>
+    </section>
+  </main>
 
-<section id="contact" class="contact">
-  <h2>Let’s work together</h2>
-  <p>I’m open to internships and entry-level software roles. Send me an email or connect on LinkedIn.</p>
-  <div class="btns"><a class="btn primary" href="mailto:akhilatripuramalla@gmail.com">Email me</a><a class="btn ghost" href="https://linkedin.com/in/akhila-tripuramalla" target="_blank" rel="noopener">LinkedIn</a></div>
-</section>
-</main>
-<footer>© 2026 Tripuramalla Uma Venkata Akhila · Dachepalli, Andhra Pradesh</footer>
-</div>
+  <footer>
+    <p>&copy; 2026 Tripuramalla Uma Venkata Akhila &bull; Hosted on <a href="https://github.com/akhila-tripuramalla/my-portfolio" target="_blank" rel="noopener">GitHub Pages</a></p>
+  </footer>
+
 </body>
 </html>
